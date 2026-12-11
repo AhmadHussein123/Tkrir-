@@ -1,0 +1,6 @@
+{
+  "appId": "com.myapp.boltproject",
+  "appName": "My App",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
